@@ -1,2 +1,2 @@
-# cookieClicker
+# Cookie Clicker
 (:
